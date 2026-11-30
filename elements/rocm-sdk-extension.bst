@@ -12,7 +12,7 @@ config:
 
   metadata:
     Runtime:
-      name: org.freedesktop.Platform.amd.ROCm
+      name: org.freedesktop.Platform.amd.%{rocm-versioned-name}
       runtime: org.freedesktop.Platform/%{flatpak_arch}/%{branch}
       sdk: org.freedesktop.Sdk/%{flatpak_arch}/%{branch}
 

@@ -33,10 +33,16 @@ variables:
   lib: "lib"
   conf-root: "rocm-libraries/projects/composablekernel"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DROCM_PATH=
     -DROCM_DIR=
     -DBUILD_TESTING=OFF
     -DMIOPEN_REQ_LIBS_ONLY=ON
     -DHIPTENSOR_REQ_LIBS_ONLY=ON
+
+sources:
+  (>):
+  - kind: patch
+    path: patch/0001-ck-gfx90c-build-support.patch
+    strip-level: 1

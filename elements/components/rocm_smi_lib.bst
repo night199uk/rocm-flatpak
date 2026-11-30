@@ -20,7 +20,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/rocm-smi-lib"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DTHEROCK_HAS_BUNDLED_LIBDRM=OFF
-    -DCMAKE_C_FLAGS=-I%{rocm-gl-prefix}/include
-    -DCMAKE_CXX_FLAGS=-I%{rocm-gl-prefix}/include
+    -DCMAKE_C_FLAGS=-I%{rocm-runtime-prefix}/include
+    -DCMAKE_CXX_FLAGS=-I%{rocm-runtime-prefix}/include

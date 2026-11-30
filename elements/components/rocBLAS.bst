@@ -46,7 +46,7 @@ environment:
   PIP_NO_BUILD_ISOLATION: "1"
   PIP_NO_DEPS: "1"
   PIP_DISABLE_PIP_VERSION_CHECK: "1"
-  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-gl-prefix}/lib"
+  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-runtime-prefix}/lib"
   # TheRock's rocBLAS pre-hook prepends the ROCm and LLVM bin directories so
   # Tensile can find hipconfig and the compiler. ROCM_PATH is deliberately
   # left unset: clang then derives the device library location from its own
@@ -58,7 +58,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-libraries/projects/rocblas"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DROCM_PATH=
     -DROCM_DIR=

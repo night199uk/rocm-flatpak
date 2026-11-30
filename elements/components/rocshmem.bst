@@ -30,7 +30,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/rocshmem"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DCMAKE_CXX_FLAGS_INIT="-I%{rocm-runtime-prefix}/include"
     -DHSA_INCLUDE_DIR=%{rocm-runtime-prefix}/include
     -DCMAKE_VERBOSE_MAKEFILE=OFF

@@ -52,7 +52,7 @@ environment:
   OMP_NUM_THREADS: "16"
   # TensileLite imports rocisa._rocisa, which links libclang-cpp from the
   # amd-llvm tree. Build-time imports do not inherit the install RPATH.
-  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-gl-prefix}/lib"
+  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-runtime-prefix}/lib"
   # TheRock's rocBLAS/hipBLASLt pre-hooks prepend the ROCm and LLVM bin
   # directories so Tensile can find hipconfig and the compiler. ROCM_PATH is
   # deliberately left unset: clang then derives the device library location
@@ -67,7 +67,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-libraries/projects/hipblaslt"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DHIPBLASLT_ENABLE_BLIS=OFF
     -DHIPBLASLT_ENABLE_CLIENT=OFF

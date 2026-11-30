@@ -26,7 +26,7 @@ variables:
   lib: "lib"
   conf-root: "math-libs/libhipcxx"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DLIBHIPCXX_COPY_TO_BUILD=ON
     -DHIP_PLATFORM=amd
     -DROCM_PATH=

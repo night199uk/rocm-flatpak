@@ -29,9 +29,9 @@ variables:
   conf-root: "rocm-systems/projects/rocdecode"
   cmake-local: >-
     -DROCM_PATH=
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
-    -DLIBDRM_AMDGPU_INCLUDE_DIR=%{rocm-gl-prefix}/include
-    -DLIBDRM_AMDGPU_LIBRARY=%{rocm-gl-prefix}/lib/libdrm_amdgpu.so
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
+    -DLIBDRM_AMDGPU_INCLUDE_DIR=%{rocm-runtime-prefix}/include
+    -DLIBDRM_AMDGPU_LIBRARY=%{rocm-runtime-prefix}/lib/libdrm_amdgpu.so
 
 sources:
   (>):

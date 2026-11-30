@@ -22,7 +22,7 @@ variables:
   lib: "lib"
   conf-root: "optional-sources/hrx"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DBUILD_SHARED_LIBS=ON
     -DHRX_BUILD_CTS=ON
     -DIREE_BUILD_TESTS=OFF

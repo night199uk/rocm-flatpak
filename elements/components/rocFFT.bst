@@ -28,14 +28,14 @@ depends:
 environment:
   # rocfft_aot_helper loads libhiprtc, which links libclang-cpp from the
   # amd-llvm tree; build-time executables do not inherit the install RPATH.
-  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-gl-prefix}/lib"
+  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-runtime-prefix}/lib"
 
 variables:
   prefix: "%{rocm-prefix}"
   lib: "lib"
   conf-root: "rocm-libraries/projects/rocfft"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DROCM_PATH=
     -DROCM_DIR=

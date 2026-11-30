@@ -26,7 +26,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/hipfile"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DCMAKE_VERBOSE_MAKEFILE=OFF
     -DAIS_CXX_STANDARD=20
     -DROCM_PATH=

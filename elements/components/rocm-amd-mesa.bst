@@ -41,12 +41,12 @@ depends:
 environment:
   LLVM_CONFIG: "%{rocm-sdk-llvm-prefix}/bin/llvm-config"
   PATH: "%{rocm-sdk-llvm-prefix}/bin:/usr/bin:/bin:/usr/sbin:/sbin"
-  LD_LIBRARY_PATH: "%{rocm-sdk-llvm-prefix}/lib:%{rocm-gl-prefix}/lib"
-  PKG_CONFIG_PATH: "%{libdir}/pkgconfig:%{datadir}/pkgconfig:%{rocm-sdk-llvm-prefix}/lib/pkgconfig:%{rocm-gl-prefix}/lib/pkgconfig"
+  LD_LIBRARY_PATH: "%{rocm-sdk-llvm-prefix}/lib:%{rocm-runtime-prefix}/lib"
+  PKG_CONFIG_PATH: "%{libdir}/pkgconfig:%{datadir}/pkgconfig:%{rocm-sdk-llvm-prefix}/lib/pkgconfig:%{rocm-runtime-prefix}/lib/pkgconfig"
   CXXFLAGS: "%{target_flags} -std=gnu++17"
 
 variables:
-  prefix: "/usr/lib/%{gcc_triplet}/GL/ROCm"
+  prefix: "%{rocm-runtime-prefix}"
   lib: "lib"
   debugdir: "/usr/lib/debug"
   debugdatadir: "%{debugdir}%{prefix}"

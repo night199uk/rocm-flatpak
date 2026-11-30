@@ -11,7 +11,7 @@ depends:
 - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
 
 variables:
-  prefix: "/usr/lib/%{gcc_triplet}/GL/ROCm"
+  prefix: "%{rocm-runtime-prefix}"
   meson-local: >-
     -Dintel=disabled
     -Dradeon=disabled

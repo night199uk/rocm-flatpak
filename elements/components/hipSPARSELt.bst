@@ -33,7 +33,7 @@ build-depends:
 environment:
   # rocisa imports libclang-cpp at build time and Tensile needs hipconfig and
   # the compiler on PATH. Leave ROCM_PATH unset so clang infers device libs.
-  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-gl-prefix}/lib"
+  LD_LIBRARY_PATH: "%{rocm-llvm-prefix}/lib:%{rocm-prefix}/lib:%{rocm-runtime-prefix}/lib"
   PATH: "%{rocm-prefix}/bin:%{rocm-llvm-prefix}/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 depends:
@@ -51,7 +51,7 @@ variables:
   # hipSPARSELt only supports gfx942/gfx950/gfx1250; let it select its own
   # default ("all") instead of forcing gfx1100 through the toolchain.
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DROCM_GPU_TARGETS=
     -DGPU_TARGETS=all

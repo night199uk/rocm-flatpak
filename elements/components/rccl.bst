@@ -42,7 +42,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/rccl"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DROCM_PATH=
     -DCMAKE_SHARED_LINKER_FLAGS="-L%{rocm-runtime-prefix}/lib"

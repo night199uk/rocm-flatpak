@@ -41,7 +41,7 @@ variables:
   conf-root: "compiler/amd-llvm/llvm"
   cmake-local: >-
     -DCMAKE_PROJECT_TOP_LEVEL_INCLUDES=%{build-root}/compiler/pre_hook_amd-llvm.cmake
-    -DCMAKE_PREFIX_PATH="%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-runtime-prefix};/usr"
     -DTHEROCK_SOURCE_DIR=%{build-root}
     -DTHEROCK_ROCM_SYSTEMS_SOURCE_DIR=%{build-root}/rocm-systems
     -DTHEROCK_BUILD_LLVM_TESTS=OFF

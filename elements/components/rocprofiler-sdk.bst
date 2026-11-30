@@ -43,7 +43,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/rocprofiler-sdk"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DROCPROFILER_BUILD_CI=ON
     -DROCPROFILER_BUILD_DEVELOPER=OFF
