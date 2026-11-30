@@ -22,7 +22,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-libraries/shared/origami"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-runtime-prefix};/usr"
     -DHIP_PLATFORM=amd
     -DORIGAMI_BUILD_SHARED_LIBS=ON
     -DORIGAMI_BUILD_TESTING=OFF

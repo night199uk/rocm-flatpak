@@ -21,5 +21,5 @@ variables:
   lib: "lib"
   conf-root: "compiler/hipify"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIPIFY_INSTALL_CLANG_HEADERS=OFF

@@ -27,6 +27,6 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/hip-tests/catch"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DCMAKE_BUILD_WITH_INSTALL_RPATH=ON

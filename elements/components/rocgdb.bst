@@ -40,7 +40,7 @@ variables:
   lib: "lib"
   conf-root: "debug-tools/rocgdb"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DPATCHELF=/usr/bin/patchelf
     -DBUILD_TESTING=OFF
     -DROCM_VERSION=7.14.0

@@ -26,6 +26,6 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/aqlprofile"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DAQLPROFILE_BUILD_TESTS=OFF
     -DHIP_PLATFORM=amd

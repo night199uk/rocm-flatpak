@@ -13,7 +13,7 @@ config:
   commands:
   - |
     set -e
-    src="/usr/lib/%{gcc_triplet}/GL/ROCm"
+    src="%{rocm-runtime-prefix}"
     dst="%{install-root}%{rocm-runtime-prefix}"
     mkdir -p "$dst"
     for d in bin etc lib share; do

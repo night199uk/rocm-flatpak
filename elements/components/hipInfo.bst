@@ -22,6 +22,6 @@ variables:
   lib: "lib"
   conf-root: "core/hipInfo"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DHIP_TESTS_DIR=%{build-root}/rocm-systems/projects/hip-tests

@@ -9,7 +9,7 @@ config:
 
   metadata:
     Runtime:
-      name: org.freedesktop.Platform.GL.ROCm
+      name: org.freedesktop.Platform.GL.%{rocm-versioned-name}
       runtime: org.freedesktop.Platform/%{flatpak_arch}/%{branch}
       sdk: org.freedesktop.Sdk/%{flatpak_arch}/%{branch}
 

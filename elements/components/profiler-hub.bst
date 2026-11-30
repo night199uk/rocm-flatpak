@@ -20,7 +20,7 @@ variables:
   lib: "lib"
   conf-root: "profiler-hub/profilers/profiler-hub"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-runtime-prefix};/usr"
     -DFMT_VERSION=11.1.3
     -DPROFILER_HUB_BUILD_TESTS=OFF
     -DPROFILER_HUB_BUILD_BENCHMARKS=OFF

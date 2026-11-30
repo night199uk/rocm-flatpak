@@ -21,7 +21,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/shared/kpack"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DBUILD_TESTING=OFF
     -DBUILD_SHARED_LIBS=ON
     -DCMAKE_MODULE_PATH=%{build-root}/files/cmake

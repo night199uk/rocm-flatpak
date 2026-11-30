@@ -40,7 +40,7 @@ variables:
   lib: "lib"
   conf-root: "rocm-systems/projects/clr"
   cmake-local: >-
-    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;%{rocm-gl-prefix};/usr"
+    -DCMAKE_PREFIX_PATH="%{rocm-runtime-prefix};%{rocm-prefix};%{rocm-llvm-prefix};%{rocm-prefix}/lib/rocm_sysdeps;/usr"
     -DHIP_PLATFORM=amd
     -DCMAKE_LIBRARY_PATH=/usr/lib/%{gcc_triplet}:/usr/lib
     -DHIP_COMMON_DIR=%{build-root}/rocm-systems/projects/hip

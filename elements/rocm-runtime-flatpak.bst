@@ -9,4 +9,4 @@ build-depends:
     flatpak-image: True
 
 config:
-  branch: "%{rocm-gl-branch}"
+  branch: "%{branch}"

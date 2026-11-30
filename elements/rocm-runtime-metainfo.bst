@@ -13,8 +13,7 @@ depends:
 variables:
   prefix: "%{rocm-runtime-prefix}"
   datadir: "%{prefix}/share"
-  app-id: >-
-    org.freedesktop.Platform.GL.ROCm
+  app-id: org.freedesktop.Platform.GL.%{rocm-versioned-name}
 
 config:
   install-commands:
@@ -53,6 +52,6 @@ sources:
   track: "%{rocmtag}"
   checkout-submodules: false
   full-clone: false
-  ref: therock-7.14-0-g418cd5f63abb7a604bad5874cd7b2e29334e640f
+  ref: therock-10.0-0-g16adc4d875fd4f65ea23c7c84e1c66706fde3047
 - kind: local
   path: files/appdata.template
