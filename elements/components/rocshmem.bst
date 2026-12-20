@@ -11,7 +11,7 @@ build-depends:
 - freedesktop-sdk.bst:components/patchelf.bst
 - freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- vendor/freedesktop-sdk-extra/components/numactl.bst
+- freedesktop-sdk-extra.bst:components/numactl.bst
 - third-party/therock-fmt.bst
 - third-party/therock-googletest.bst
 - components/amd-llvm.bst
@@ -21,7 +21,7 @@ build-depends:
 - components/ROCR-Runtime.bst
 
 depends:
-- vendor/freedesktop-sdk-extra/components/numactl.bst
+- freedesktop-sdk-extra.bst:components/numactl.bst
 - components/amdsmi.bst
 - components/hip-clr.bst
 

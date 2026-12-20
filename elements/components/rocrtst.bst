@@ -18,7 +18,7 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:components/elfutils.bst
-- vendor/freedesktop-sdk-extra/components/numactl.bst
+- freedesktop-sdk-extra.bst:components/numactl.bst
 - third-party/therock-hwloc.bst
 - components/ocl-clr.bst
 - components/rocm-libdrm.bst
