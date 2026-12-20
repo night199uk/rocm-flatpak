@@ -11,8 +11,8 @@ build-depends:
 - freedesktop-sdk.bst:components/patchelf.bst
 - freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- freedesktop-sdk-extra.bst:components/boost.bst
-- freedesktop-sdk-extra.bst:components/openblas.bst
+- vendor/freedesktop-sdk-extra/components/boost.bst
+- vendor/freedesktop-sdk-extra/components/openblas.bst
 - third-party/therock-catch2.bst
 - third-party/therock-fmt.bst
 - third-party/therock-googletest.bst
@@ -29,7 +29,7 @@ build-depends:
 - components/roctracer.bst
 
 depends:
-- freedesktop-sdk-extra.bst:components/openblas.bst
+- vendor/freedesktop-sdk-extra/components/openblas.bst
 - components/hip-clr.bst
 - components/rocm-libdrm.bst
 - components/rocprofiler-sdk.bst

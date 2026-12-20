@@ -13,11 +13,11 @@ build-depends:
 - freedesktop-sdk.bst:components/python3-packaging.bst
 - freedesktop-sdk.bst:components/python3-pyyaml.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- freedesktop-sdk-extra.bst:components/boost.bst
-- freedesktop-sdk-extra.bst:components/openblas.bst
-- freedesktop-sdk-extra.bst:components/python-numpy.bst
-- freedesktop-sdk-extra.bst:components/python3-joblib.bst
-- freedesktop-sdk-extra.bst:components/python3-msgpack.bst
+- vendor/freedesktop-sdk-extra/components/boost.bst
+- vendor/freedesktop-sdk-extra/components/openblas.bst
+- vendor/freedesktop-sdk-extra/components/python-numpy.bst
+- vendor/freedesktop-sdk-extra/components/python3-joblib.bst
+- vendor/freedesktop-sdk-extra/components/python3-msgpack.bst
 - third-party/therock-fmt.bst
 - third-party/therock-googletest.bst
 - third-party/therock-libdivide.bst
@@ -38,7 +38,7 @@ build-depends:
 - components/roctracer.bst
 
 depends:
-- freedesktop-sdk-extra.bst:components/openblas.bst
+- vendor/freedesktop-sdk-extra/components/openblas.bst
 - components/amdsmi.bst
 - components/hip-clr.bst
 - components/rocm_smi_lib.bst
