@@ -17,10 +17,10 @@ build-depends:
 - freedesktop-sdk.bst:components/python3-setuptools.bst
 - freedesktop-sdk.bst:components/python3-wheel.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- freedesktop-sdk-extra.bst:components/boost.bst
-- freedesktop-sdk-extra.bst:components/python-numpy.bst
-- freedesktop-sdk-extra.bst:components/python3-joblib.bst
-- freedesktop-sdk-extra.bst:components/python3-msgpack.bst
+- vendor/freedesktop-sdk-extra/components/boost.bst
+- vendor/freedesktop-sdk-extra/components/python-numpy.bst
+- vendor/freedesktop-sdk-extra/components/python3-joblib.bst
+- vendor/freedesktop-sdk-extra/components/python3-msgpack.bst
 - third-party/therock-googletest.bst
 - third-party/therock-msgpack-cxx.bst
 - components/amd-llvm.bst
