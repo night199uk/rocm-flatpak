@@ -13,10 +13,10 @@ build-depends:
 - freedesktop-sdk.bst:components/python3-packaging.bst
 - freedesktop-sdk.bst:components/python3-pyyaml.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- vendor/freedesktop-sdk-extra/components/openblas.bst
-- vendor/freedesktop-sdk-extra/components/python-numpy.bst
-- vendor/freedesktop-sdk-extra/components/python3-joblib.bst
-- vendor/freedesktop-sdk-extra/components/python3-msgpack.bst
+- freedesktop-sdk-extra.bst:components/openblas.bst
+- freedesktop-sdk-extra.bst:components/python-numpy.bst
+- freedesktop-sdk-extra.bst:components/python3-joblib.bst
+- freedesktop-sdk-extra.bst:components/python3-msgpack.bst
 - third-party/therock-googletest.bst
 - third-party/therock-msgpack-cxx.bst
 - third-party/therock-robin-map.bst
@@ -37,7 +37,7 @@ environment:
   PATH: "%{rocm-prefix}/bin:%{rocm-llvm-prefix}/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 depends:
-- vendor/freedesktop-sdk-extra/components/openblas.bst
+- freedesktop-sdk-extra.bst:components/openblas.bst
 - components/amdsmi.bst
 - components/hip-clr.bst
 - components/rocm_smi_lib.bst

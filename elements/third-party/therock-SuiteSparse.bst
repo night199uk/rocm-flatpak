@@ -9,7 +9,7 @@ build-depends:
 - freedesktop-sdk.bst:components/patchelf.bst
 - freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- vendor/freedesktop-sdk-extra/components/openblas.bst
+- freedesktop-sdk-extra.bst:components/openblas.bst
 
 variables:
   prefix: "%{rocm-prefix}"

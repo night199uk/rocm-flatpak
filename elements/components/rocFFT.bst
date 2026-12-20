@@ -12,7 +12,7 @@ build-depends:
 - freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/sqlite.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- vendor/freedesktop-sdk-extra/components/boost.bst
+- freedesktop-sdk-extra.bst:components/boost.bst
 - third-party/therock-fftw3.bst
 - third-party/therock-fftw3f.bst
 - third-party/therock-googletest.bst

@@ -13,7 +13,7 @@ build-depends:
 - freedesktop-sdk.bst:components/python3.bst
 - freedesktop-sdk.bst:components/vim.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- vendor/freedesktop-sdk-extra/components/numactl.bst
+- freedesktop-sdk-extra.bst:components/numactl.bst
 - third-party/therock-simde.bst
 - components/amd-llvm.bst
 - components/rocm-libdrm.bst
@@ -21,7 +21,7 @@ build-depends:
 
 depends:
 - freedesktop-sdk.bst:components/elfutils.bst
-- vendor/freedesktop-sdk-extra/components/numactl.bst
+- freedesktop-sdk-extra.bst:components/numactl.bst
 - components/rocm-libdrm.bst
 - components/rocprofiler-register.bst
 

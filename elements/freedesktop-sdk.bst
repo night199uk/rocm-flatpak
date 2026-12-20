@@ -8,5 +8,5 @@ config:
 sources:
 - kind: git
   url: 'gitlab:freedesktop-sdk/freedesktop-sdk.git'
-  track: 'freedesktop-sdk-25.08.16'
-  ref: c4f8b7234c787e8282fb9d4f208b08f9f677eba9
+  track: 'freedesktop-sdk-26.08.4'
+  ref: 114ae909ec9881958bd507c8b4414aa33f758d2b

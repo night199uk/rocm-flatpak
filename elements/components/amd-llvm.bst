@@ -24,7 +24,7 @@ build-depends:
 - freedesktop-sdk.bst:components/zlib.bst
 - freedesktop-sdk.bst:components/zstd.bst
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
-- vendor/freedesktop-sdk-extra/components/numactl.bst
+- freedesktop-sdk-extra.bst:components/numactl.bst
 - components/rocm-cmake.bst
 - components/rocm-libdrm.bst
 
@@ -32,7 +32,7 @@ depends:
 - freedesktop-sdk.bst:components/elfutils.bst
 - freedesktop-sdk.bst:components/zlib.bst
 - freedesktop-sdk.bst:components/zstd.bst
-- vendor/freedesktop-sdk-extra/components/numactl.bst
+- freedesktop-sdk-extra.bst:components/numactl.bst
 - components/rocm-libdrm.bst
 
 variables:
